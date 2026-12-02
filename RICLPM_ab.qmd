@@ -165,9 +165,9 @@ The syntax for specifying the first part of the `BETWEEN` level of the DMBM excl
             WCY3 BY Y3; Y3@0.001;
 
             ! WITHIN-PERSON COMPONENTS FOR AUTOREGRESSIONS (A)
-            WCA1 BY A1; A1@0.001;
-            WCA2 BY A2; A2@0.001;
-            WCA3 BY A3; A3@0.001;
+            WCA1 BY A1; A1@0.0001;
+            WCA2 BY A2; A2@0.0001;
+            WCA3 BY A3; A3@0.0001;
 
 
 ! ---------------------------------------------------------
@@ -223,9 +223,9 @@ The syntax for specifying the first part of the `BETWEEN` level of the DMBM incl
             WCY3 BY Y3; Y3@0.001;
 
             ! WITHIN-PERSON COMPONENTS FOR AUTOREGRESSIONS (A)
-            WCA1 BY A1; A1@0.001;
-            WCA2 BY A2; A2@0.001;
-            WCA3 BY A3; A3@0.001;
+            WCA1 BY A1; A1@0.0001;
+            WCA2 BY A2; A2@0.0001;
+            WCA3 BY A3; A3@0.0001;
 
             ! WITHIN-PERSON COMPONENTS FOR COMPOUND VARIANCE (C)
             WCC1 BY C1; C1@0.001;
