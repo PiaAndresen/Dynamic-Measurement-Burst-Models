@@ -23,7 +23,7 @@ VARIABLE: NAMES = ID hour Y1 Y2 Y3;
           TYPE = TWOLEVEL;
           ESTIMATOR = BAYES;
           BITERATIONS = (10000);
-          PROCESSORS = 30;
+          PROCESSORS = 4;
 ```
 
 ## The MODEL command

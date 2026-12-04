@@ -41,7 +41,7 @@ ANALYSIS:
             ESTIMATOR = BAYES;
             BITERATIONS = (10000);
             CHAINS=2;
-            PROCESSORS = 30;
+            PROCESSORS = 4;
 
 
 ! ---------------------------------------------------------
