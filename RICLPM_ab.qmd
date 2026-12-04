@@ -53,7 +53,7 @@ ANALYSIS:
           FBITERATIONS = (50000);
           THIN = 10;
           CHAINS=2;
-          PROCESSORS = 40;
+          PROCESSORS = 4;
 
 ! ---------------------------------------------------------
 ! MODEL DEFINITION
@@ -102,7 +102,7 @@ ANALYSIS:
           FBITERATIONS = (50000);
           THIN = 10;
           CHAINS=2;
-          PROCESSORS = 40;
+          PROCESSORS = 4;
 
 ! ---------------------------------------------------------
 ! MODEL DEFINITION
